@@ -1,7 +1,7 @@
 # MedRadar AI
 ## Healthcare and Insurance Intelligence
 
-Generated: 2026-12-09 13:32 UTC
+Generated: 2026-12-09 18:59 UTC
 Total monitored items: 52
 
 ## Rules of use of the identity of the Authority
@@ -15,7 +15,7 @@ Rules of use of the identity of the Authority | General Authority for Food and D
 
 ---
 
-## help and support
+## Help and support
 - Source: Saudi Food and Drug Authority
 - Topics: medicines
 - Published: Not provided
@@ -253,7 +253,7 @@ E-Services - Service Level Agreement Search Suggestions for you + Training + Ser
 - First detected: 2026-11-26T01:08:50.524965+00:00
 - Link: https://www.moh.gov.sa/userprofile/pages/default.aspx
 
-خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: ded256a2-69f8-e03b-cb65-56ce85a7f5c6 التاريخ والوقت: 29/06/48 04:32:08 م العودة إلى الموقع
+خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 91e556a2-7936-e03b-11dc-12ad52073d34 التاريخ والوقت: 29/06/48 09:58:52 م العودة إلى الموقع
 
 ---
 

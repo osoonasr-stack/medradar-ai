@@ -1,7 +1,7 @@
 # MedRadar AI
 ## Healthcare and Insurance Intelligence
 
-Generated: 2026-12-17 06:55 UTC
+Generated: 2026-12-17 12:48 UTC
 Total monitored items: 52
 
 ## Rules of use of the identity of the Authority
@@ -209,7 +209,7 @@ About MOH Portal - Freedom of Access to Information (ATI) Policy Search Suggesti
 - First detected: 2026-11-26T01:08:52.654506+00:00
 - Link: https://www.moh.gov.sa/en/support/pages/default.aspx
 
-Support and Help - Support and Help Search Suggestions for you + Training + Services + Articles MOH Portal Support and Help Support and Help Listen Support and Help Page Content ​​​​​​ The Ministry of Health is committed to provide assistance and health services in various forms: textual and visual, aiming to achieve the ministry’s targets. In this context, the Help & Support section on the Ministry of Health 's electronic portal offers all the help and health services needed by portal visitors,
+Support and Help - Support and Help Search Suggestions for you + Training + Services + Articles MOH Portal Support and Help Support and Help Listen Support and Help Page Content ​​​​​​​​ The Ministry of Health is committed to provide assistance and health services in various forms: textual and visual, aiming to achieve the ministry’s targets. In this context, the Help & Support section on the Ministry of Health 's electronic portal offers all the help and health services needed by portal visitor
 
 ---
 
@@ -242,7 +242,7 @@ Health Emergencies - Health Emergencies Search Suggestions for you + Training + 
 - First detected: 2026-11-26T01:08:51.247325+00:00
 - Link: https://www.moh.gov.sa/en/eservices/pages/e-agreement.aspx
 
-E-Services - Service Level Agreement Search Suggestions for you + Training + Services + Articles MOH Portal E-Services Service Level Agreement Listen Service Level Agreement Page Content In its continuous efforts to improve the health standards of its citizens, the Ministry's Service Level Agreement for e-Services on the Ministry of Health Portal aims to clearly define and explain the quality of healthcare services provided through various systems and services. Additionally, it outlines the righ
+E-Services - Service Level Agreement Search Suggestions for you + Training + Services + Articles MOH Portal E-Services Service Level Agreement Listen Service Level Agreement Page Content ​​​​​ In its continuous efforts to improve the health standards of its citizens, the Ministry's Service Level Agreement for e-Services on the Ministry of Health Portal aims to clearly define and explain the quality of healthcare services provided through various systems and services. Additionally, it outlines th
 
 ---
 
@@ -253,7 +253,7 @@ E-Services - Service Level Agreement Search Suggestions for you + Training + Ser
 - First detected: 2026-11-26T01:08:50.524965+00:00
 - Link: https://www.moh.gov.sa/userprofile/pages/default.aspx
 
-خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 4d4f59a2-a9a7-e03b-a5f1-3d8112cbcedb التاريخ والوقت: 08/07/48 09:54:35 ص العودة إلى الموقع
+خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 866359a2-9903-e03b-7b2a-ff711b58c9fc التاريخ والوقت: 08/07/48 03:47:58 م العودة إلى الموقع
 
 ---
 

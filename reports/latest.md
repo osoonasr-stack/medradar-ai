@@ -1,7 +1,7 @@
 # MedRadar AI
 ## Healthcare and Insurance Intelligence
 
-Generated: 2026-12-22 06:59 UTC
+Generated: 2026-12-22 12:54 UTC
 Total monitored items: 52
 
 ## Rules of use of the identity of the Authority
@@ -50,7 +50,7 @@ Awards and Achievements | General Authority for Food and Drug Skip to main conte
 
 ## Guideline Manuals
 - Source: Saudi Food and Drug Authority
-- Topics: approvals, regulation, medicines, quality
+- Topics: approvals, medicines, quality
 - Published: Not provided
 - First detected: 2026-11-26T01:10:07.679059+00:00
 - Link: https://www.sfda.gov.sa/en/guide
@@ -253,7 +253,7 @@ E-Services - Service Level Agreement Search Suggestions for you + Training + Ser
 - First detected: 2026-11-26T01:08:50.524965+00:00
 - Link: https://www.moh.gov.sa/userprofile/pages/default.aspx
 
-خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 86eb5aa2-b975-e03b-7b2a-f9d0e0b4aaea التاريخ والوقت: 13/07/48 09:58:41 ص العودة إلى الموقع
+خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: d6ff5aa2-09e3-e03b-7b2a-f1c90f948079 التاريخ والوقت: 13/07/48 03:53:42 م العودة إلى الموقع
 
 ---
 

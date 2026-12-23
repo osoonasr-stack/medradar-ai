@@ -1,7 +1,7 @@
 # MedRadar AI
 ## Healthcare and Insurance Intelligence
 
-Generated: 2026-12-23 00:57 UTC
+Generated: 2026-12-23 06:59 UTC
 Total monitored items: 52
 
 ## Rules of use of the identity of the Authority
@@ -99,7 +99,7 @@ SFDA Services | General Authority for Food and Drug Skip to main content A gover
 - First detected: 2026-11-26T01:09:51.807405+00:00
 - Link: https://www.sfda.gov.sa/en/magazines
 
-Scientific Magazines And Articles | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Tue 22 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Autho
+Scientific Magazines And Articles | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Wed 23 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Autho
 
 ---
 
@@ -253,7 +253,7 @@ E-Services - Service Level Agreement Search Suggestions for you + Training + Ser
 - First detected: 2026-11-26T01:08:50.524965+00:00
 - Link: https://www.moh.gov.sa/userprofile/pages/default.aspx
 
-خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 3b295ba2-2910-e03b-cb65-53180ffd1a30 التاريخ والوقت: 14/07/48 03:57:04 ص العودة إلى الموقع
+خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: e63d5ba2-6981-e03b-7b2a-f760886af1e2 التاريخ والوقت: 14/07/48 09:58:18 ص العودة إلى الموقع
 
 ---
 

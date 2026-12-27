@@ -1,7 +1,7 @@
 # MedRadar AI
 ## Healthcare and Insurance Intelligence
 
-Generated: 2026-12-27 13:00 UTC
+Generated: 2026-12-27 22:05 UTC
 Total monitored items: 52
 
 ## Rules of use of the identity of the Authority
@@ -11,7 +11,7 @@ Total monitored items: 52
 - First detected: 2026-11-26T01:10:08.696657+00:00
 - Link: https://www.sfda.gov.sa/en/rules-of-use
 
-Rules of use of the identity of the Authority | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Gove
+Rules of use of the identity of the Authority | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Gove
 
 ---
 
@@ -22,7 +22,7 @@ Rules of use of the identity of the Authority | General Authority for Food and D
 - First detected: 2026-11-26T01:10:08.472729+00:00
 - Link: https://www.sfda.gov.sa/en/help-support
 
-Help and support | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920
+Help and support | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920
 
 ---
 
@@ -77,7 +77,7 @@ Laws and Regulations | General Authority for Food and Drug Skip to main content 
 - First detected: 2026-11-26T01:10:02.159288+00:00
 - Link: https://www.sfda.gov.sa/en/lists-categories
 
-Information Lists | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 2026092292
+Information Lists | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 2026092292
 
 ---
 
@@ -110,7 +110,7 @@ Scientific Magazines And Articles | General Authority for Food and Drug Skip to 
 - First detected: 2026-11-26T01:09:47.492422+00:00
 - Link: https://www.sfda.gov.sa/en/node/17859
 
-التعاون الدولي | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920 ا
+التعاون الدولي | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920 ا
 
 ---
 
@@ -121,7 +121,7 @@ Scientific Magazines And Articles | General Authority for Food and Drug Skip to 
 - First detected: 2026-11-26T01:09:41.456701+00:00
 - Link: https://www.sfda.gov.sa/en/node/17855
 
-اللجنة الوطنية للتغذية | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260
+اللجنة الوطنية للتغذية | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260
 
 ---
 
@@ -132,7 +132,7 @@ Scientific Magazines And Articles | General Authority for Food and Drug Skip to 
 - First detected: 2026-11-26T01:09:36.180525+00:00
 - Link: https://www.sfda.gov.sa/en/node/17858
 
-الهيئة في 2030 | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920 ا
+الهيئة في 2030 | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920 ا
 
 ---
 
@@ -154,7 +154,7 @@ Executive Management | General Authority for Food and Drug Skip to main content 
 - First detected: 2026-11-26T01:09:25.743073+00:00
 - Link: https://www.sfda.gov.sa/en/board-of-directors
 
-Board of directors | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 202609229
+Board of directors | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 202609229
 
 ---
 
@@ -165,7 +165,7 @@ Board of directors | General Authority for Food and Drug Skip to main content A 
 - First detected: 2026-11-26T01:09:20.696393+00:00
 - Link: https://www.sfda.gov.sa/en/authority-memberships
 
-Authority Memberships | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 202609
+Authority Memberships | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 202609
 
 ---
 
@@ -176,7 +176,7 @@ Authority Memberships | General Authority for Food and Drug Skip to main content
 - First detected: 2026-11-26T01:09:15.381696+00:00
 - Link: https://www.sfda.gov.sa/en/authority-strategy
 
-Authority Strategy | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 202609229
+Authority Strategy | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 202609229
 
 ---
 
@@ -198,7 +198,7 @@ FAQs - General FAQs Search Suggestions for you + Training + Services + Articles 
 - First detected: 2026-11-26T01:08:53.173585+00:00
 - Link: https://www.moh.gov.sa/en/portal/pages/info-rights.aspx
 
-About MOH Portal - Freedom of Access to Information (ATI) Policy Search Suggestions for you + Training + Services + Articles MOH Portal About MOH Portal Freedom of Access to Information (ATI) Policy Freedom of Access to Information (ATI) Policy Listen Freedom of Access to Information (ATI) Policy Page Image Image Caption ​ Page Content ​​​​​​​​​​​​​​​ Introduction: This guideline document is designed to provide a comprehensive overview of the Freedom of Information (FOI) processes in alignment w
+About MOH Portal - Freedom of Access to Information (ATI) Policy Search Suggestions for you + Training + Services + Articles MOH Portal About MOH Portal Freedom of Access to Information (ATI) Policy Freedom of Access to Information (ATI) Policy Listen Page Image Page Content ​​​​​​​​​​​​​​​​​ Introduction: This guideline document is designed to provide a comprehensive overview of the Freedom of Information (FOI) processes in alignment with the regulations set forth by the National Data Managemen
 
 ---
 
@@ -253,7 +253,7 @@ E-Services - Service Level Agreement Search Suggestions for you + Training + Ser
 - First detected: 2026-11-26T01:08:50.524965+00:00
 - Link: https://www.moh.gov.sa/userprofile/pages/default.aspx
 
-خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 2f9c5ca2-d9c2-e03b-cb65-555bf69a5577 التاريخ والوقت: 18/07/48 04:00:00 م العودة إلى الموقع
+خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 55bb5ca2-39cc-e03b-cb65-59ae25e17193 التاريخ والوقت: 19/07/48 01:04:21 ص العودة إلى الموقع
 
 ---
 
@@ -495,7 +495,7 @@ Vision Realization Office - Vision Realization Office Search Suggestions for you
 - First detected: 2026-11-26T01:08:36.456497+00:00
 - Link: https://www.moh.gov.sa/en/portal/pages/default.aspx
 
-About MOH Portal - About MOH Portal Search Suggestions for you + Training + Services + Articles MOH Portal About MOH Portal About MOH Portal Listen Page Image Page Content ​​​​​​​​​​​​​​​Now that momentous technical progress has had its influence upon every aspect of life, and as internet users are on the increase day after another, especially in searching for information and seeking to carry out the services more easily and conveniently, the interest in e-portals, especially the government ones
+About MOH Portal - About MOH Portal Search Suggestions for you + Training + Services + Articles MOH Portal About MOH Portal About MOH Portal Listen Page Image Page Content ​​​​​​​​​​​​​​​​​​Now that momentous technical progress has had its influence upon every aspect of life, and as internet users are on the increase day after another, especially in searching for information and seeking to carry out the services more easily and conveniently, the interest in e-portals, especially the government o
 
 ---
 
@@ -528,7 +528,7 @@ Anti-Discrimination Policy - Services and Information Search Suggestions for you
 - First detected: 2026-11-26T01:08:35.448201+00:00
 - Link: https://www.moh.gov.sa/en/ministry/pxmp/pages/default.aspx
 
-Patient Satisfaction Survey Results - ​Patient Experience Measurement Search Suggestions for you + Training + Services + Articles MOH Portal The Ministry Patient Satisfaction Survey Results ​Patient Experience Measurement Listen Page Content ​​ ​​​​​​​​​​​​​​​​The Patient Experience Measurement Program , provided by the Ministry of Health (MOH), is one of the national transformation initiatives to improve patient experience and to achieve distinctive health care by the Assistant Agency for Plann
+Patient Satisfaction Survey Results - ​Patient Experience Measurement Search Suggestions for you + Training + Services + Articles MOH Portal The Ministry Patient Satisfaction Survey Results ​Patient Experience Measurement Listen Page Image Page Content ​​​​ ​​​​​​​​​​​​​​​​The Patient Experience Measurement Program , provided by the Ministry of Health (MOH), is one of the national transformation initiatives to improve patient experience and to achieve distinctive health care by the Assistant Age
 
 ---
 

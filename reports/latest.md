@@ -1,7 +1,7 @@
 # MedRadar AI
 ## Healthcare and Insurance Intelligence
 
-Generated: 2026-12-27 22:05 UTC
+Generated: 2026-12-28 05:56 UTC
 Total monitored items: 52
 
 ## Rules of use of the identity of the Authority
@@ -33,7 +33,7 @@ Help and support | General Authority for Food and Drug Skip to main content A go
 - First detected: 2026-11-26T01:10:08.229499+00:00
 - Link: https://www.sfda.gov.sa/en/drugs_circulars_withdrawal
 
-Drugs circulars and withdrawal | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authorit
+Drugs circulars and withdrawal | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authorit
 
 ---
 
@@ -44,7 +44,7 @@ Drugs circulars and withdrawal | General Authority for Food and Drug Skip to mai
 - First detected: 2026-11-26T01:10:07.946528+00:00
 - Link: https://www.sfda.gov.sa/en/awardsandachievements
 
-Awards and Achievements | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 2026
+Awards and Achievements | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 2026
 
 ---
 
@@ -55,7 +55,7 @@ Awards and Achievements | General Authority for Food and Drug Skip to main conte
 - First detected: 2026-11-26T01:10:07.679059+00:00
 - Link: https://www.sfda.gov.sa/en/guide
 
-Guidelines | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920 Guide
+Guidelines | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920 Guide
 
 ---
 
@@ -66,7 +66,7 @@ Guidelines | General Authority for Food and Drug Skip to main content A governme
 - First detected: 2026-11-26T01:10:07.381504+00:00
 - Link: https://www.sfda.gov.sa/en/regulations
 
-Laws and Regulations | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 2026092
+Laws and Regulations | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 2026092
 
 ---
 
@@ -88,7 +88,7 @@ Information Lists | General Authority for Food and Drug Skip to main content A g
 - First detected: 2026-11-26T01:09:56.905160+00:00
 - Link: https://www.sfda.gov.sa/en/eservices
 
-SFDA Services | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920 SF
+SFDA Services | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 20260922920 SF
 
 ---
 
@@ -99,7 +99,7 @@ SFDA Services | General Authority for Food and Drug Skip to main content A gover
 - First detected: 2026-11-26T01:09:51.807405+00:00
 - Link: https://www.sfda.gov.sa/en/magazines
 
-Scientific Magazines And Articles | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Autho
+Scientific Magazines And Articles | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Autho
 
 ---
 
@@ -143,7 +143,7 @@ Scientific Magazines And Articles | General Authority for Food and Drug Skip to 
 - First detected: 2026-11-26T01:09:31.042629+00:00
 - Link: https://www.sfda.gov.sa/en/executive-management
 
-Executive Management | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Sun 27 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 2026092
+Executive Management | General Authority for Food and Drug Skip to main content A government website registered with the Digital Government Authority. How you know? Mon 28 Dec 2026 Beta version Official Saudi Government websites URL ends with .gov.sa Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa . Official Reliable websites use HTTPS Ensure the website is using the HTTPS protocol. Registered on Digital Government Authority: 2026092
 
 ---
 
@@ -253,7 +253,7 @@ E-Services - Service Level Agreement Search Suggestions for you + Training + Ser
 - First detected: 2026-11-26T01:08:50.524965+00:00
 - Link: https://www.moh.gov.sa/userprofile/pages/default.aspx
 
-خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 55bb5ca2-39cc-e03b-cb65-59ae25e17193 التاريخ والوقت: 19/07/48 01:04:21 ص العودة إلى الموقع
+خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 4fd65ca2-89b5-e03b-7b2a-f4e692ed4502 التاريخ والوقت: 19/07/48 08:55:48 ص العودة إلى الموقع
 
 ---
 

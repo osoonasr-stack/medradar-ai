@@ -1,7 +1,7 @@
 # MedRadar AI
 ## Healthcare and Insurance Intelligence
 
-Generated: 2026-12-28 05:56 UTC
+Generated: 2026-12-28 16:15 UTC
 Total monitored items: 52
 
 ## Rules of use of the identity of the Authority
@@ -198,7 +198,7 @@ FAQs - General FAQs Search Suggestions for you + Training + Services + Articles 
 - First detected: 2026-11-26T01:08:53.173585+00:00
 - Link: https://www.moh.gov.sa/en/portal/pages/info-rights.aspx
 
-About MOH Portal - Freedom of Access to Information (ATI) Policy Search Suggestions for you + Training + Services + Articles MOH Portal About MOH Portal Freedom of Access to Information (ATI) Policy Freedom of Access to Information (ATI) Policy Listen Page Image Page Content ​​​​​​​​​​​​​​​​​ Introduction: This guideline document is designed to provide a comprehensive overview of the Freedom of Information (FOI) processes in alignment with the regulations set forth by the National Data Managemen
+About MOH Portal - Freedom of Access to Information (ATI) Policy Search Suggestions for you + Training + Services + Articles MOH Portal About MOH Portal Freedom of Access to Information (ATI) Policy Freedom of Access to Information (ATI) Policy Listen Page Image Page Content ​​​​​​​​​​​​​​​​​​​ Introduction: This guideline document is designed to provide a comprehensive overview of the Freedom of Information (FOI) processes in alignment with the regulations set forth by the National Data Managem
 
 ---
 
@@ -253,7 +253,7 @@ E-Services - Service Level Agreement Search Suggestions for you + Training + Ser
 - First detected: 2026-11-26T01:08:50.524965+00:00
 - Link: https://www.moh.gov.sa/userprofile/pages/default.aspx
 
-خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: 4fd65ca2-89b5-e03b-7b2a-f4e692ed4502 التاريخ والوقت: 19/07/48 08:55:48 ص العودة إلى الموقع
+خطأ عذراً، لقد حدث خطأ حدث خطأ غير متوقع. صفحة صيانة أجزاء ويب : إذا كان لديك إذن، يمكنك استخدام هذه الصفحة لإغلاق أجزاء ويب بشكل مؤقت أو إزالة الإعدادات الشخصية. لمزيد من المعلومات، اتصل بمسؤول الموقع الخاص بك. تفاصيل فنية استكشاف أخطاء Microsoft SharePoint Foundation وإصلاحها. معرّف الارتباط: b5f95ca2-394f-e03b-a5f1-375169710380 التاريخ والوقت: 19/07/48 07:14:24 م العودة إلى الموقع
 
 ---
 
@@ -429,7 +429,7 @@ Educational Content - Educational Categories Search Suggestions for you + Traini
 - First detected: 2026-11-26T01:08:40.161113+00:00
 - Link: https://www.moh.gov.sa/en/healthawareness/pilgrims-health/pages/default.aspx
 
-Health Requirements Search Suggestions for you + Training + Services + Articles MOH Portal Health Awareness Pilgrim’s Health Pilgrim’s Health Listen Page Content ​​​​​​​​​​​The Kingdom pays great attention to the health sector and seeks to provide high quality health services to citizens, residents, visitors, and pilgrims. This has been obviously reflected in all efforts made by the Ministry of Health (MOH) and its portal, which is considered one of the most effective channels of communication b
+Health Requirements Search Suggestions for you + Training + Services + Articles MOH Portal Health Awareness Pilgrim’s Health Pilgrim’s Health Listen Page Image Page Content ​​​​​​​​​​​​​The Kingdom pays great attention to the health sector and seeks to provide high quality health services to citizens, residents, visitors, and pilgrims. This has been obviously reflected in all efforts made by the Ministry of Health (MOH) and its portal, which is considered one of the most effective channels of co
 
 ---
 
@@ -484,7 +484,7 @@ Interactive Map of Hospitals and Healthcare Centers - Interactive Map of Hospita
 - First detected: 2026-11-26T01:08:37.106384+00:00
 - Link: https://www.moh.gov.sa/en/ministry/vro/pages/default.aspx
 
-Vision Realization Office - Vision Realization Office Search Suggestions for you + Training + Services + Articles MOH Portal The Ministry Vision Realization Office Vision Realization Office Listen Page Content ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​Vision: A health system that promotes, protects and restores the health of both individuals and the society. Mission: To transform the health sector in a gradual, safe and efficient manner, from beneficiary's perspective, to ensure that the system is dynami
+Vision Realization Office - Vision Realization Office Search Suggestions for you + Training + Services + Articles MOH Portal The Ministry Vision Realization Office Vision Realization Office Listen Page Image Page Content ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​Vision: A health system that promotes, protects and restores the health of both individuals and the society. Mission: To transform the health sector in a gradual, safe and efficient manner, from beneficiary's perspective, to ensure that the sys
 
 ---
 
